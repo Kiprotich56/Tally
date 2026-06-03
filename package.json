@@ -1,0 +1,25 @@
+{
+  "name": "tallys-barbershop-management",
+  "version": "1.0.0",
+  "description": "Complete Barbershop Management System with appointment scheduling, commission tracking, and inventory management",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm test --workspaces",
+    "start": "npm start --workspaces"
+  },
+  "keywords": [
+    "barbershop",
+    "management",
+    "scheduling",
+    "commission",
+    "inventory"
+  ],
+  "author": "Development Team",
+  "license": "ISC"
+}
